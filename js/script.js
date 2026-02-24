@@ -1,0 +1,24 @@
+const numero = document.getElementById("numero");
+const btn = document.getElementById("btn");
+
+const emoji = ['😊', '😂', '🤣', '😁', '😒'];
+
+numero.style.fontSize = "100px";
+
+btn.addEventListener("click", () => {
+    numero.textContent = emoji[Math.floor(Math.random() * 5)];
+    clearInterval(auto);
+});
+
+const auto = setInterval(() => {
+    numero.textContent = emoji[Math.floor(Math.random() * 5)];
+}, 1000);
+
+//  // // // // // // // // // // // // // // // //
+
+const jogos = ["Counter Strike 2", "World of Warcraft", "League Of Legends", "Fortnite", "Sea Of Thieves"];
+
+jogo.textContent = jogos[2];
+
+// // // // // // // // // // // // // // // // // 
+
